@@ -1,4 +1,4 @@
-# **Aggravated Bosses** - 2026.11.17 (Playtest)
+# **Aggravated Bosses** - 2026.12.01 (Playtest)
 
 * Current 7z Compressed Mod File Size: "1.4GB"
 
@@ -9,6 +9,13 @@
 **Formerly known as "Aggro Titans"**
 
 * Happy 4 Years to Sonic Frontiers!!!
+
+
+
+##### **β10**
+
+* Fixed an issue where Homing Shot doesn't activate with its default prompt despite setting the Combo Edit config to "Default"
+* Updated Supreme's script for base Ouranos island.
 
 
 
