@@ -528,13 +528,22 @@ Code "Supreme Dynamics"
 						WriteProtected<byte>(ATSHOT2, _gb31);
 						break;
 					case "zev_rfl_lsXX":
-						WriteProtected<byte>(ATSHOT2, _gb29);
+						if (!isRifleBeast0)
+						{ WriteProtected<byte>(ATSHOT2, _gb27); }
+						else
+						{ WriteProtected<byte>(ATSHOT2, _gb29); }
 						break;
 					case "zev_rfl_sp02":
-						WriteProtected<byte>(ATSHOT2, _gb27);
+						if (!isRifleBeast0)
+						{ WriteProtected<byte>(ATSHOT2, _gb31); }
+						else
+						{ WriteProtected<byte>(ATSHOT2, _gb27); }
 						break;
 					case "zev_rfl_spX2":
-						WriteProtected<byte>(ATSHOT2, _gb41);
+						if (!isRifleBeast0)
+						{ WriteProtected<byte>(ATSHOT2, _gb31); }
+						else
+						{ WriteProtected<byte>(ATSHOT2, _gb41); }
 						break;
 					case "bo4162":
 						WriteProtected<byte>(AT0RING, _gb39);
@@ -555,6 +564,7 @@ Code "Supreme Dynamics"
 					case "zev_rfl_spQTE01":
 					case "zev_rfl_laser01":
 					case "zev_rfl_shoot01":
+					case "zev_rfl_wnglsr1":
 						pkinematics->Position = new System.Numerics.Vector3(-125.826f, 238.337f, -1170.940f);
 						pkinematics->Rotation = new System.Numerics.Quaternion(0.0f, 1.0f, 0.0f, 0.0f);
 						break;

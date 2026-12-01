@@ -83,6 +83,7 @@ Patch "Monologue"
 	#import "Graphics"
 	#import "Plugins"
     #lib "Reflection"
+	#lib "Lua"
 	#lib "HMM"
 	#lib "INI"
     #load "WindowsBase.dll"
@@ -153,7 +154,7 @@ Patch "Monologue"
 	if (Addressbo6180 == 0) { /* 0x141466D28 */ Addressbo6180 = ScanSignature ("bo6180", "xxxxxx"); }
 	if (Addressbo6190 == 0) { /* 0x141466CF8 */ Addressbo6190 = ScanSignature ("bo6190", "xxxxxx"); }
 	if (AddressBlow00 == 0) { /* 0x141466728 */ AddressBlow00 = ScanSignature ("zev_blow_rifleboss", "xxxxxxxxxxxxxxxxxx"); }
-	
+		
     if (!IsConfigInitialised)
     {
 		var mod = HMM.GetModByID("566416");
@@ -274,14 +275,10 @@ Patch "Monologue"
 Code "Darkball QTE"
 //
 	#include "Reflection" noemit
-    #import "GOComponents"
-    #import "PlayerVisuals"
 	#import "Services"
 	#import "Graphics"
 	#import "Plugins"
     #lib "Reflection"
-	#lib "HMM"
-	#lib "INI"
 	using System.Numerics;
     using System.Collections.Generic;
     using System.IO;
@@ -376,6 +373,7 @@ Code "No_Tackle"
 	static bool ModsChecked = false;
 	static bool isQOLAddons = false;
 	static bool isSprHprUDX = false;
+	static bool isDefShad01 = false;
 	
 	static int NoTackle = 0;
     static int ReplaceNum = 0;
@@ -409,11 +407,12 @@ Code "No_Tackle"
 		if (!ModsChecked)
 		{ 
 			isQOLAddons = HMM.GetMods().Where(x => x.Name == "Quality of Life Additions").Count() > 0;	
-			isSprHprUDX = HMM.GetMods().Where(x => x.Name == "Super/Hyper Sonic Ultimate DX").Count() > 0;			
+			isSprHprUDX = HMM.GetMods().Where(x => x.Name == "Super/Hyper Sonic Ultimate DX").Count() > 0;
+			isDefShad01 = HMM.GetMods().Where(x => x.Name == "Shadow The Hedgehog").Count() > 0;			
 			ModsChecked = true;
 		}
 
-        if ((NoTackle != 0) || (isQOLAddons) || (isSprHprUDX))
+		if ((NoTackle != 0) || (isQOLAddons) || (isSprHprUDX) || (isDefShad01))
         { shieldBool = true; }
         else
         { shieldBool = false; }
