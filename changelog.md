@@ -1,4 +1,4 @@
-# **Aggravated Bosses** - 2026.12.01 (Playtest)
+# **Aggravated Bosses** - 2026.12.29 (Playtest)
 
 * Current 7z Compressed Mod File Size: "1.4GB"
 
@@ -16,6 +16,7 @@
 
 * Fixed an issue where Homing Shot doesn't activate with its default prompt despite setting the Combo Edit config to "Default"
 * Updated Supreme's script for base Ouranos island.
+* Fixed an issue with Wyvern's Psycho QTE in Battle Rush where floating cylinder models can be seen in the far background during the event.
 
 
 
