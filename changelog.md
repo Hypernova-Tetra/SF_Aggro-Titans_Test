@@ -1,14 +1,16 @@
-# **Aggravated Bosses** - 2026.12.29 (Playtest)
+# **Aggravated Bosses** - 2027.01.01 (Playtest)
 
 * Current 7z Compressed Mod File Size: "1.4GB"
 
 
 
-#### **1.50 - Frontiers 4th Anniversary Update**
+##### **Aggra-Bosses**
+
+##### **1.50 - The New Years Update**
 
 **Formerly known as "Aggro Titans"**
 
-* Happy 4 Years to Sonic Frontiers!!!
+* Happy New Year 2027
 
 
 
@@ -22,7 +24,7 @@
 
 ##### **β09**
 
-* Adjusted a QTE trigger when Supreme's 2nd Immediate Action normally plays in Phase 1, instead plays during Phase 2 when speedblitzing the boss.
+* QTEs that play from Supreme's forced actions in Phase 1, will switch to their Phase 2 variant if you go through Phase 1 without triggering Supreme's forced actions and triggering Phase 2.
 * Added a "Mod-Check" for "Super/Hyper Ultimate DX" to disable Riflebeast's "Tackle Attack" when activated to prevent softlocking or crashing when parrying the attack.
 * (Patch 26.11.18) - Fixed a crash in "Restored Vanilla" Phase 2 Bitlaser scene due to mismatching source names.
 
@@ -99,9 +101,10 @@
 
 
 
-#### **β00 - Open Playtest**
+#### **β00 - Open Playtest Starts**
 
 * Bumped version number for Open Playtest Release.
+* Happy 4 Years to Sonic Frontiers!!!
 
 
 
